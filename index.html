@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <title>KiranTech | Digital Transformation</title>
 <meta name="description" content="KiranTech: distillery ERP on ERPNext with real-time plant data from PLC, DCS and SCADA. Production, quality, accounts, GST, HRMS and analytics in one platform.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   nav.navbar, footer.web-footer { display: none !important; }
@@ -277,10 +279,11 @@
 
   /* KiranTech */
   #mt .logo { display: flex; align-items: center; gap: 10px; }
-  #mt .logo i { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--ink); color: #fff; display: grid; place-items: center; font-style: normal; font-size: 18px; font-weight: 800; letter-spacing: -.04em; }
-  #mt .logo span { display: block; margin: 0; color: var(--ink); font-family: "KT Archivo", "KT Inter", "Segoe UI", Arial, sans-serif; font-size: 22px; font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
-  #mt .logo span b { display: inline; margin: 0; color: var(--blue); font-size: inherit; font-weight: inherit; }
-  #mt .logo span small { display: block; margin-top: 3px; font-family: "KT Inter", "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--text); }
+  #mt .logo i { flex: none; position: relative; isolation: isolate; overflow: hidden; width: 48px; height: 48px; border-radius: 10px; background: #0f172a; color: #fff; display: flex; align-items: center; justify-content: center; font-family: "Syne", "KT Archivo", sans-serif; font-style: normal; font-size: 19.8px; font-weight: 800; line-height: 1; letter-spacing: -1px; }
+  #mt .logo i::before { content: ""; position: absolute; z-index: -1; width: 60px; height: 60px; top: -20px; right: -20px; border-radius: 50%; background: #2563eb; opacity: .3; }
+  #mt .logo span { display: block; margin: 0; color: #0f172a; font-family: "Syne", "KT Archivo", "Segoe UI", Arial, sans-serif; font-size: 20.6px; font-weight: 800; line-height: 1.2; letter-spacing: -.5px; }
+  #mt .logo span b { display: inline; margin: 0; color: #2563eb; font-size: inherit; font-weight: inherit; }
+  #mt .logo span small { display: block; margin-top: -2px; font-family: "KT Inter", "Segoe UI", Arial, sans-serif; font-size: 9.9px; font-weight: 400; line-height: 1.5; letter-spacing: 2px; text-transform: uppercase; color: #64748b; }
   #mt .foot .f-logo { display: inline-flex; }
   #mt .ceo2 { max-width: 1160px; display: flex; align-items: center; gap: 80px; flex-wrap: wrap; }
   #mt .ceo-av { flex: 0 0 300px; position: relative; }
